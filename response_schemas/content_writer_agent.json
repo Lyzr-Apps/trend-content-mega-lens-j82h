@@ -1,0 +1,38 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "69985283a1589b1b569480ef",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "reels_script": {
+      "title": "string",
+      "hook": "string",
+      "body": "string",
+      "cta": "string",
+      "visual_notes": "string",
+      "estimated_duration": "string"
+    },
+    "carousel": {
+      "slides": [
+        {
+          "slide_number": "number",
+          "heading": "string",
+          "body": "string"
+        }
+      ],
+      "main_caption": "string",
+      "hashtags": "string"
+    },
+    "stories": [
+      {
+        "frame_number": "number",
+        "text": "string",
+        "sticker_suggestion": "string",
+        "engagement_prompt": "string"
+      }
+    ],
+    "tone_used": "string",
+    "topic_focus": "string"
+  }
+}

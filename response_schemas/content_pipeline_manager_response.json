@@ -1,0 +1,132 @@
+{
+  "agent_name": "Content Pipeline Manager",
+  "agent_id": "6998529fd64492098049cb47",
+  "description": "Coordinates trend research and content writing sub-agents; aggregates a complete content package (scripts, captions, stories) for user review.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "research": {
+      "trending_topics": [
+        {
+          "topic": "string",
+          "relevance_score": "string",
+          "why_trending": "string"
+        }
+      ],
+      "viral_hooks": [
+        {
+          "hook": "string",
+          "format": "string",
+          "example": "string"
+        }
+      ],
+      "hashtags": [
+        "string"
+      ],
+      "content_angles": [
+        {
+          "angle": "string",
+          "description": "string",
+          "content_type": "string"
+        }
+      ],
+      "trending_formats": [
+        "string"
+      ]
+    },
+    "content": {
+      "reels_script": {
+        "title": "string",
+        "hook": "string",
+        "body": "string",
+        "cta": "string",
+        "visual_notes": "string",
+        "estimated_duration": "string"
+      },
+      "carousel": {
+        "slides": [
+          {
+            "slide_number": "number",
+            "heading": "string",
+            "body": "string"
+          }
+        ],
+        "main_caption": "string",
+        "hashtags": "string"
+      },
+      "stories": [
+        {
+          "frame_number": "number",
+          "text": "string",
+          "sticker_suggestion": "string",
+          "engagement_prompt": "string"
+        }
+      ],
+      "tone_used": "string",
+      "topic_focus": "string"
+    }
+  },
+  "example_response": {
+    "research": {
+      "trending_topics": [
+        {
+          "topic": "sample string",
+          "relevance_score": "sample string",
+          "why_trending": "sample string"
+        }
+      ],
+      "viral_hooks": [
+        {
+          "hook": "sample string",
+          "format": "sample string",
+          "example": "sample string"
+        }
+      ],
+      "hashtags": [
+        "sample string"
+      ],
+      "content_angles": [
+        {
+          "angle": "sample string",
+          "description": "sample string",
+          "content_type": "sample string"
+        }
+      ],
+      "trending_formats": [
+        "sample string"
+      ]
+    },
+    "content": {
+      "reels_script": {
+        "title": "sample string",
+        "hook": "sample string",
+        "body": "sample string",
+        "cta": "sample string",
+        "visual_notes": "sample string",
+        "estimated_duration": "sample string"
+      },
+      "carousel": {
+        "slides": [
+          {
+            "slide_number": 0,
+            "heading": "sample string",
+            "body": "sample string"
+          }
+        ],
+        "main_caption": "sample string",
+        "hashtags": "sample string"
+      },
+      "stories": [
+        {
+          "frame_number": 0,
+          "text": "sample string",
+          "sticker_suggestion": "sample string",
+          "engagement_prompt": "sample string"
+        }
+      ],
+      "tone_used": "sample string",
+      "topic_focus": "sample string"
+    }
+  }
+}

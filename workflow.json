@@ -1,0 +1,63 @@
+{
+  "workflow": {
+    "nodes": [
+      {"id": "input_node", "type": "Input", "label": "Content Brief", "nodeCategory": "input"},
+      {"id": "manager_agent", "type": "Agent", "label": "Content Pipeline Manager", "nodeCategory": "agent", "agent_id": "6998529fd64492098049cb47"},
+      {"id": "research_agent", "type": "Agent", "label": "Trend Research Agent", "nodeCategory": "agent", "agent_id": "69985283df489db34d9e6dd5"},
+      {"id": "writer_agent", "type": "Agent", "label": "Content Writer Agent", "nodeCategory": "agent", "agent_id": "69985283a1589b1b569480ef"},
+      {"id": "scheduling_agent", "type": "Agent", "label": "Scheduling Agent", "nodeCategory": "agent", "agent_id": "69985284df489db34d9e6dd7"},
+      {"id": "output_node", "type": "Output", "label": "Content Output", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input_node", "target": "manager_agent"},
+      {"source": "manager_agent", "target": "research_agent"},
+      {"source": "manager_agent", "target": "writer_agent"},
+      {"source": "manager_agent", "target": "scheduling_agent"},
+      {"source": "research_agent", "target": "output_node"},
+      {"source": "writer_agent", "target": "output_node"},
+      {"source": "scheduling_agent", "target": "output_node"}
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "6998529fd64492098049cb47",
+      "name": "Content Pipeline Manager",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": ["69985283df489db34d9e6dd5", "69985283a1589b1b569480ef"]
+    },
+    {
+      "agent_id": "69985283df489db34d9e6dd5",
+      "name": "Trend Research Agent",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": []
+    },
+    {
+      "agent_id": "69985283a1589b1b569480ef",
+      "name": "Content Writer Agent",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "managed_agents": []
+    },
+    {
+      "agent_id": "69985284df489db34d9e6dd7",
+      "name": "Scheduling Agent",
+      "type": "independent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": []
+    }
+  ]
+}

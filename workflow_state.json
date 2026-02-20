@@ -1,0 +1,18 @@
+{
+  "agents": {
+    "Content Pipeline Manager": "6998529fd64492098049cb47",
+    "Trend Research Agent": "69985283df489db34d9e6dd5",
+    "Content Writer Agent": "69985283a1589b1b569480ef",
+    "Scheduling Agent": "69985284df489db34d9e6dd7"
+  },
+  "manager_agent_id": "6998529fd64492098049cb47",
+  "sub_agent_ids": [
+    "69985283df489db34d9e6dd5",
+    "69985283a1589b1b569480ef"
+  ],
+  "independent_agent_ids": [
+    "69985284df489db34d9e6dd7"
+  ],
+  "rag_ids": {},
+  "schedule_ids": {}
+}

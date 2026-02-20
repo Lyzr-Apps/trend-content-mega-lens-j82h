@@ -1,0 +1,25 @@
+{
+  "agent_name": "Scheduling Agent",
+  "agent_id": "69985284df489db34d9e6dd7",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "scheduled_post": {
+      "post_id": "string",
+      "title": "string",
+      "content_type": "string",
+      "scheduled_date": "string",
+      "scheduled_time": "string",
+      "content_preview": "string",
+      "hashtags": "string",
+      "status": "string"
+    },
+    "confirmation_message": "string",
+    "calendar_position": {
+      "day_of_week": "string",
+      "week_number": "string",
+      "conflicts": "string"
+    }
+  }
+}

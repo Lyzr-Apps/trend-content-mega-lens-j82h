@@ -1,0 +1,32 @@
+{
+  "agent_name": "Trend Research Agent",
+  "agent_id": "69985283df489db34d9e6dd5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "trending_topics": [
+      {
+        "topic": "string",
+        "relevance_score": "string",
+        "why_trending": "string"
+      }
+    ],
+    "viral_hooks": [
+      {
+        "hook": "string",
+        "format": "string",
+        "example": "string"
+      }
+    ],
+    "hashtags": ["string"],
+    "content_angles": [
+      {
+        "angle": "string",
+        "description": "string",
+        "content_type": "string"
+      }
+    ],
+    "trending_formats": ["string"]
+  }
+}
